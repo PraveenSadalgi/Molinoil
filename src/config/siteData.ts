@@ -136,20 +136,6 @@ export const SITE_CONFIG = {
       imageAlt: "MOLINOL German Lubricants red bucket",
       accentColor: "red",
     },
-    {
-      id: "motoforce-marshal-pump-set-oil",
-      name: "Motoforce Marshal Pump Set Oil",
-      brand: "Motoforce",
-      isSeparateBrand: true,
-      viscosity: "SAE 20W40",
-      packSize: "3.5 Litres",
-      category: "Agricultural Pump Set Oil",
-      description: "Designed for agricultural diesel pump sets.",
-      image: "/images/product-motoforce-pump-oil.webp",
-      imageAlt:
-        "Motoforce Marshal Pump Set Oil SAE 20W40 3.5 Litres blue container",
-      accentColor: "blue",
-    },
   ] satisfies ProductItem[],
   benefitsSection: {
     heading: "Performance You Can Depend On",

@@ -199,7 +199,7 @@ export function ProductCarousel() {
           ref={emblaRef}
           className="overflow-hidden cursor-grab active:cursor-grabbing"
           aria-roledescription="carousel"
-          aria-label="MOLINOL and Motoforce lubricant product lineup"
+          aria-label="MOLINOL lubricant product lineup"
         >
           <div className="flex select-none">
             {carouselItems.map((item) => (

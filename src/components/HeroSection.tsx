@@ -139,7 +139,7 @@ export function HeroSection() {
                 </div>
                 <div className="border-x border-white/10">
                   <span className="block font-bold text-white">Tractor Duty</span>
-                  <span className="text-neutral-400">Agri &amp; Pump Sets</span>
+                  <span className="text-neutral-400">Agri Applications</span>
                 </div>
                 <div>
                   <span className="block font-bold text-white">Industrial</span>
