@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-molinol-yellow: #ffeb00;
+  --color-molinol-red: #e30613;
+  --color-molinol-black: #111111;
+  --color-molinol-light: #f7f7f7;
+  --color-molinol-gold: #d4a017;
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-barlow-condensed), "Barlow Condensed", sans-serif;
+}
+
+:root {
+  --molinol-yellow: #ffeb00;
+  --molinol-red: #e30613;
+  --molinol-black: #111111;
+  --molinol-light: #f7f7f7;
+  --molinol-gold: #d4a017;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.font-heading {
+  font-family: var(--font-heading), "Barlow Condensed", sans-serif;
+}
